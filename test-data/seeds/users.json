@@ -1,0 +1,5 @@
+[
+  { "email": "admin@showcase.dev", "password": "Admin123!", "role": "admin", "name": "Alex Admin" },
+  { "email": "manager@showcase.dev", "password": "Manager123!", "role": "manager", "name": "Sarah Manager" },
+  { "email": "viewer@showcase.dev", "password": "Viewer123!", "role": "viewer", "name": "Victor Viewer" }
+]
